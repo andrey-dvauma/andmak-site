@@ -27,6 +27,19 @@ a.primary{background:linear-gradient(140deg,#e3cf9c,#c0a566);color:#1b1710}
 a.ghost{border:1px solid var(--line);color:var(--text)}
 .small{margin-top:22px;font-size:12px;color:#7f7869}
 </style>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114807279', 'ym');
+
+    ym(114807279, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114807279" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body>
   <div class="card">
@@ -41,5 +54,19 @@ a.ghost{border:1px solid var(--line);color:var(--text)}
     </div>
     <div class="small">АНДМАК · реставрация антикварной мебели · Москва</div>
   </div>
+
+<script>
+(function(){
+  function goal(n){ try { if (window.ym) ym(114807279,'reachGoal',n); } catch(e){} }
+  goal('form_sent');
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest ? ev.target.closest('a') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') === 0) goal('phone_click');
+    else if (/wa\.me|t\.me|max\.ru/.test(href)) goal('messenger_click');
+  }, true);
+})();
+</script>
 </body>
 </html>
