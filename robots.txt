@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+
+Host: andmak.ru
+
+Sitemap: https://andmak.ru/sitemap.xml
